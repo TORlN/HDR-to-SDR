@@ -81,7 +81,7 @@ Pro licenses are sold through [Lemon Squeezy](https://hdrtosdr.com/#pricing) and
 
 The license token is stored in `%APPDATA%\HDR-to-SDR\license.dat` as an HMAC-signed, hardware-bound file. Copying the file to another machine will not work: the signing key is derived from a build-time secret combined with the machine's hardware fingerprint, so a token can be verified only by a genuine build running on the machine it was issued to.
 
-**Upgrading from 3.1.x or earlier:** tokens issued before 3.2.0 were signed without that secret, so they cannot be trusted offline and are re-validated online once, then rewritten in the new format. In practice this means the first launch after updating needs an internet connection; if you launch offline on that one run, the app will ask you to activate. Reconnect and relaunch and it will pick the license back up, without consuming an extra activation. After that, offline use is indefinite as described above.
+**Upgrading from 3.1.x or earlier:** If Pro is locked after you update, re-enter your existing license key while online. If your device limit has been reached, use **Manage activations** to free up an old slot.
 
 ### Forking
 
